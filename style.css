@@ -1,0 +1,50 @@
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: 0;
+    font-family: Nunito, sans-serif;
+}
+
+header {
+    padding-inline: 24px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1400px;
+    margin-inline: auto;
+}
+
+.title {
+    font-weight: 800;
+}
+
+.header-content p {
+    font-weight: 600;
+}
+
+.header-content p i {
+    rotate: -34deg;
+}
+
+.countries-container {
+    max-width: 1400px;
+    margin-inline: auto;
+    padding: 40px 24px;
+
+}
+
+.country-card {
+    width: 250px;
+    height: 160px;
+}
+
+.country-card img {
+    width: 100%;
+}
